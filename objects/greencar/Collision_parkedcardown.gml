@@ -2,3 +2,16 @@
 /// @DnDVersion : 1
 /// @DnDHash : 2F7D2305
 speed = 0;
+
+/// @DnDAction : YoYo Games.Instances.Sprite_Animation_Speed
+/// @DnDVersion : 1
+/// @DnDHash : 6C35C517
+/// @DnDArgument : "speed" "0"
+image_speed = 0;
+
+/// @DnDAction : YoYo Games.Audio.Play_Audio
+/// @DnDVersion : 1.1
+/// @DnDHash : 6B414D83
+/// @DnDArgument : "soundid" "Crashsound"
+/// @DnDSaveInfo : "soundid" "Crashsound"
+audio_play_sound(Crashsound, 0, 0, 1.0, undefined, 1.0);
