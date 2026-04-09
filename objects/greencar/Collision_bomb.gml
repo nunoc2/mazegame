@@ -2,3 +2,10 @@
 /// @DnDVersion : 1
 /// @DnDHash : 730F8AC0
 room_restart();
+
+/// @DnDAction : YoYo Games.Audio.Play_Audio
+/// @DnDVersion : 1.1
+/// @DnDHash : 668C5655
+/// @DnDArgument : "soundid" "Crashsound"
+/// @DnDSaveInfo : "soundid" "Crashsound"
+audio_play_sound(Crashsound, 0, 0, 1.0, undefined, 1.0);

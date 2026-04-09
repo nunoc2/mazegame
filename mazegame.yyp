@@ -7,6 +7,8 @@
     {"id":{"name":"Level3","path":"rooms/Level3/Level3.yy",},"order":2,},
     {"id":{"name":"spr_bomb","path":"sprites/spr_bomb/spr_bomb.yy",},"order":12,},
     {"id":{"name":"greencar","path":"objects/greencar/greencar.yy",},"order":0,},
+    {"id":{"name":"wheel","path":"objects/wheel/wheel.yy",},"order":8,},
+    {"id":{"name":"spr_wheel","path":"sprites/spr_wheel/spr_wheel.yy",},"order":13,},
     {"id":{"name":"spr_cargreenright","path":"sprites/spr_cargreenright/spr_cargreenright.yy",},"order":2,},
     {"id":{"name":"Sprite11","path":"sprites/Sprite11/Sprite11.yy",},"order":11,},
     {"id":{"name":"Spr_cargreenleft","path":"sprites/Spr_cargreenleft/Spr_cargreenleft.yy",},"order":0,},
